@@ -26,7 +26,7 @@ It can be obtained via the following address: https://disc.gsfc.nasa.gov/dataset
 #train
 python tools/train.py -d hko7  -c configs/hko7/RLNet.py --ex_name hko7/RLNet -e 50 --batch_size 4 --val_batch_size 4 --gpus 0
 #test
-python tools/test.py -d hko7  -c configs/hko7/RLNet.py --ex_name test/hko7/RLNet --batch_size 4 --val_batch_size 4 --test --gpus 0 
+python tools/test.py -d hko7  -c configs/hko7/RLNet.py --ex_name hko7/RLNet --batch_size 4 --val_batch_size 4 --test --gpus 0 
 ```
 
 ## Acknowledgments
