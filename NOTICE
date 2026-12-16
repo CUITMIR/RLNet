@@ -1,0 +1,9 @@
+RLNet: A Lightweight Multi-Scale Network for Precipitation Nowcasting
+
+This distribution includes modified code from OpenSTL by CAIRI AI Lab,
+https://github.com/chengtan9907/OpenSTL (Apache License, Version 2.0).
+The standalone model adapts the SimVP spatial encoder, decoder and translator
+for RI and TSCB. Data loading, evaluation and the training loop were extracted
+and simplified for single-device RLNet experiments. See LICENSE.
+
+This distribution contains no datasets or model checkpoints.
