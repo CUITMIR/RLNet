@@ -3,7 +3,7 @@
 Standalone, single-device PyTorch implementation of the **10 → 10** RLNet
 experiment. It uses the RI/TSCB version of the SimVP translator and the RDDR
 training objective.
-![Uploading 图片1.png…]()
+<img width="1155" height="565" alt="图片1" src="https://github.com/user-attachments/assets/bbab9e50-8987-446f-8d1a-1cec9451198f" />
 
 ## Installation
 
