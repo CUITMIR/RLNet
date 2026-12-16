@@ -32,3 +32,8 @@ python -m rlnet train -d hko7 --data-root ./data --out runs/hko7 --device cuda:0
 python -m rlnet test -d hko7 --data-root ./data --checkpoint runs/hko7/checkpoints/best.pt --out runs/hko7_test --device cuda:0 --workers 2 --save-arrays
 ```
 
+## Provenance
+The implementation is adapted from [OpenSTL](https://github.com/chengtan9907/OpenSTL).
+It retains the parameter names of the RLNet variant for loading prior weights.
+The training loop and data pipeline are standalone. See [NOTICE](NOTICE) and
+[LICENSE](LICENSE) for attribution and licensing of the underlying code.
